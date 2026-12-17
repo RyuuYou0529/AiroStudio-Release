@@ -1,0 +1,7 @@
+-r windows-cp312.txt
+napari==0.8.0
+QtPy>=2.4.3,<3
+PyQt6>=6.10,<7
+dask[array]>=2025.11,<2026
+matplotlib>=3.9,<4
+Pillow>=11,<13

@@ -1,0 +1,12 @@
+numpy==2.5.2
+scipy==1.17.1
+tqdm>=4.67.1,<5
+zarr==3.3.0
+h5py>=3.11,<4
+tifffile>=2025.5.10,<2026
+scikit-image==0.25.2
+pyyaml>=6.0.2,<7
+psutil>=7,<8
+suite2p==1.1.0
+threadpoolctl>=3,<4
+torch @ https://download-r2.pytorch.org/whl/cu132/torch-2.13.0%2Bcu132-cp312-cp312-win_amd64.whl
